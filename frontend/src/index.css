@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.search-results {
+  border: 1px solid #ccc; /* Add a border to the dropdown */
+  border-radius: 4px; /* Rounded corners */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); /* Add a shadow for better visibility */
+  background-color: white; /* Background color for the dropdown */
+  z-index: 1000; /* Ensure it appears above other elements */
+  max-height: 200px; /* Limit the height of the dropdown */
+  overflow-y: auto; /* Enable scrolling if there are many results */
+}
+
+.list-group-item {
+  cursor: pointer; /* Change cursor to pointer for clickable items */
+}
+
+.list-group-item:hover {
+  background-color: #f8f9fa; /* Change background on hover */
+}
